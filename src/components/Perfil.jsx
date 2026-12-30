@@ -1,6 +1,6 @@
 import { FaFileAlt, FaGithub, FaLinkedin } from "react-icons/fa";
 import { motion } from "framer-motion";
-import perfil from "../assets/pictures/profile.png";
+import perfil from "../assets/pictures/profile-2026.png";
 import cvEs from "../assets/CV/Hoja de Vida - Santiago Camilo Rey Benavides.pdf";
 import cvEn from "../assets/CV/Resume - Santiago Camilo Rey Benavides.pdf";
 
@@ -102,7 +102,7 @@ function Perfil({ darkMode, lang }) {
           {/* 🖼 Imagen con animación muy suave */}
           <motion.img
             src={perfil}
-            alt="profile"
+            alt="Santiago Rey"
             className="w-40 sm:w-52 md:w-64 lg:w-52 xl:w-80 
                       aspect-square object-cover object-top rounded-2xl shadow-md"
             animate={{ scale: [1, 1.015, 1] }}
